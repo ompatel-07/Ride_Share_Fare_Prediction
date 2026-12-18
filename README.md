@@ -261,6 +261,49 @@ Ride_Share_Fare_Prediction/
 | .gitignore | Git file exclusion configuration |
 | README.md | Project documentation |
 
+## Windows Executable (.exe)
+
+A packaged Windows 64-bit executable is available
+for users who want to run the project without
+installing Python or its required libraries.
+
+- Version: v1.0.0
+- Platform: Windows x64
+- Package size: 103.09 MB
+- Packaging tool: PyInstaller 6.22.3
+
+### Download
+
+[Download Windows Executable (ZIP)](https://github.com/ompatel-07/Ride_Share_Fare_Prediction/releases/download/v1.0.0/Fare_Prediction_Windows_x64.zip)
+
+[View GitHub Release](https://github.com/ompatel-07/Ride_Share_Fare_Prediction/releases/tag/v1.0.0)
+
+### Execution Instructions
+
+1. Download the ZIP package.
+2. Extract the entire ZIP file.
+3. Open the Fare_Prediction folder.
+4. Open PowerShell in that folder.
+5. Execute the following command:
+
+   `.\Fare_Prediction.exe`
+
+6. Wait for the program to complete.
+7. View the generated CSV files and charts inside
+   the _internal folder.
+
+### Important Notes
+
+- No separate Python installation is required.
+- The original dataset is included.
+- Do not separate the executable from the _internal folder.
+- The executable was successfully tested inside and
+  outside the Python virtual environment on the
+  development computer.
+- Compatibility on other Windows computers has not
+  yet been tested.
+- Training times may vary depending on system performance.
+
 ## 15. Installation and Execution
 
 ### Step 1: Clone the Repository
