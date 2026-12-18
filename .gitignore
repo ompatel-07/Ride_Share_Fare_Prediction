@@ -1,0 +1,31 @@
+# Python virtual environments
+.venv/
+venv/
+
+# PyCharm settings
+.idea/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Sensitive configuration
+.env
+.env.*
+
+# Personal academic reports
+*.docx
+*.pdf
+
+# Temporary and system files
+*.tmp
+*.log
+~$*
+Thumbs.db
+Desktop.ini
+
+# Executable build files
+build/
+dist/
+*.spec
